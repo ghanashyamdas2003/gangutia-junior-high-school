@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://gangutia-junior-high-school.pages.dev/sitemap.xml
