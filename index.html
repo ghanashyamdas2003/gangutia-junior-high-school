@@ -32,6 +32,7 @@
 
     <!-- Theme -->
     <meta name="theme-color" content="#103967" />
+    <meta name="format-detection" content="telephone=no" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -50,7 +51,7 @@
     <meta property="og:site_name" content="Gangutia Junior High School" />
     <meta property="og:locale" content="en_IN" />
 
-    <!-- Twitter -->
+    <!-- Twitter / Social Media -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -64,12 +65,34 @@
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-    <!-- Google Fonts: optional browser font support -->
-    <meta name="format-detection" content="telephone=no" />
+    <!-- School Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "School",
+        "name": "Gangutia Junior High School",
+        "alternateName": "গাঙ্গুটিয়া জুনিয়র হাই স্কুল",
+        "url": "https://gangutia-junior-high-school.pages.dev/",
+        "description": "Gangutia Junior High School is a government Bengali-medium school located in Gangutia, Belda, Paschim Medinipur, West Bengal, India.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gangutia",
+          "addressLocality": "Belda",
+          "addressRegion": "West Bengal",
+          "postalCode": "721451",
+          "addressCountry": "IN"
+        },
+        "numberOfStudents": {
+          "@type": "QuantitativeValue",
+          "value": 79
+        }
+      }
+    </script>
   </head>
 
   <body>
     <div id="root"></div>
+
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
